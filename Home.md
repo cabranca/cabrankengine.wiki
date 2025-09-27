@@ -55,7 +55,7 @@ Here are some quick examples of what Cabrankengine can do:
 
 ---
 
-![Debug with ImGui](https://raw.githubusercontent.com/cabranca/game-dev/develop/docs/media/DebugImGui.png)
+![Debug with ImGui](https://raw.githubusercontent.com/cabranca/game-dev/develop/docs/media/DebugImGui.gif)
 
 *Debug with ImGui*
 
