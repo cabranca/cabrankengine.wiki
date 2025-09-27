@@ -43,13 +43,13 @@ Instead, it aims to:
 
 Here are some quick examples of what Cabrankengine can do:
 
-![Survivors-like prototype](https://raw.githubusercontent.com/cabranca/game-dev/main/docs/media/survivors_prototype.png)
+![Survivors-like prototype](https://raw.githubusercontent.com/cabranca/game-dev/develop/docs/media/Survivors-like.gif)
 
 *Survivors-like prototype*
 
 ---
 
-![2D Batch Rendering](https://raw.githubusercontent.com/cabranca/game-dev/main/docs/media/survivors_prototype.png)
+![2D Batch Rendering](https://raw.githubusercontent.com/cabranca/game-dev/develop/docs/media/2DBatchRender.gif)
 
 *2D batch rendering demo*
 
