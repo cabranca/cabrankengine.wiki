@@ -47,13 +47,19 @@ Here are some quick examples of what Cabrankengine can do:
 
 *Survivors-like prototype*
 
-![2D Rendering](https://github.com/user-attachments/assets/e0b2255f-10b3-41bd-875f-ebd6f477dc49)
+---
 
-*Basic 2D rendering demo*
+![2D Batch Rendering](https://github.com/user-attachments/assets/e0b2255f-10b3-41bd-875f-ebd6f477dc49)
+
+*2D batch rendering demo*
+
+---
 
 ![Debug with ImGui](https://github.com/user-attachments/assets/4a95939b-99a5-4357-bfbf-84101662d4a0)
 
 *Debug with ImGui*
+
+---
 
 For more, visit the [Showcase page](./Showcase).
 
