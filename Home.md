@@ -43,19 +43,19 @@ Instead, it aims to:
 
 Here are some quick examples of what Cabrankengine can do:
 
-![Survivors-like prototype](docs/media/survivors-like.gif)
+![Survivors-like prototype](../docs/media/Survivors-like.gif)
 
 *Survivors-like prototype*
 
 ---
 
-![2D Batch Rendering](docs/media/2DBatchRender.gif)
+![2D Batch Rendering](../docs/media/2DBatchRender.gif)
 
 *2D batch rendering demo*
 
 ---
 
-![Debug with ImGui](docs/media/DebugImGui.gif)
+![Debug with ImGui](../docs/media/DebugImGui.gif)
 
 *Debug with ImGui*
 
